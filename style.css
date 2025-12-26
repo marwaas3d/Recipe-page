@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Young+Serif&display=swap');
+
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+body{
+    min-height: 100vh;
+    background-color: hsl(30, 54%, 90%);
+}
+
+
+main {
+    width: 100%;
+    background-color: white;
+
+}
+
+@media (min-width: 576px) {
+    main {
+        width: 50%;
+    }
+}
+
+
+h1,h3{
+    font-family: "Young Serif", serif;
+    font-weight: 400;
+}
+
+p, ul li{
+    font-family: "Outfit", sans-serif;
+    color: hsl(30, 10%, 34%);
+}
+
+.pinkdiv{
+    background-color: hsl(330, 100%, 98%);
+    h5{
+        font-family: "Outfit", sans-serif;
+        color: hsl(332, 51%, 32%);
+    }
+    ul li::marker{
+        color: hsl(332, 51%, 32%);
+    }
+}
+
+
+
+h3{
+    color: hsl(14, 45%, 36%);
+}
+li{
+    margin-bottom: 10px;
+}
+
+.ingrediantsDiv {
+    ul {
+    list-style-type: square !important;
+    }
+    ul li::marker{
+        color: hsl(14, 45%, 36%);
+    }
+}
+
+
+.InstructionsDiv{
+    ul{
+        list-style-type: decimal;
+    li::marker{
+        color: hsl(14, 45%, 36%);
+    }
+    }
+}
+
+
+.table {
+    p{
+        margin-bottom: 0px;
+    }
+   
+    span{
+        color: hsl(14, 45%, 36%);
+    }
+}
+
+::selection{
+    background-color: hsl(14, 45%, 36%);
+    color: white;
+}
+
+::-webkit-scrollbar{
+    width: 10px;
+}
+
+::-webkit-scrollbar-thumb{
+    background-color: hsl(14, 45%, 36%);;
+    border-radius: 10px;
+    -webkit-border-radius: 10px;
+    -moz-border-radius: 10px;
+    -ms-border-radius: 10px;
+    -o-border-radius: 10px;
+}
